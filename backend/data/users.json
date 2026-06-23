@@ -1,0 +1,20 @@
+[
+  {
+    "_id": "f7ghkugtfmqnudj3q",
+    "createdAt": "2026-06-21T13:48:12.662Z",
+    "updatedAt": "2026-06-21T13:48:12.663Z",
+    "name": "System Admin",
+    "email": "admin@aps.com",
+    "password": "$2a$10$ncG8WnXrx8tjPde7EZE5Q.mK0vCfqC4hoOC6wuzoMStyTB7DHeMB.",
+    "role": "admin"
+  },
+  {
+    "_id": "owtpuftq1mqnyz40q",
+    "createdAt": "2026-06-21T15:56:58.010Z",
+    "updatedAt": "2026-06-21T15:56:58.010Z",
+    "name": "Google Customer",
+    "email": "google-sso-customer@gmail.com",
+    "googleId": "1092837465201928",
+    "role": "customer"
+  }
+]

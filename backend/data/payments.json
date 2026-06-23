@@ -1,0 +1,28 @@
+[
+  {
+    "_id": "uldoat4cjmqnz36al",
+    "createdAt": "2026-06-21T16:00:07.581Z",
+    "updatedAt": "2026-06-21T16:00:07.612Z",
+    "bookingId": "APS-2026-00001",
+    "userId": "owtpuftq1mqnyz40q",
+    "amount": 3000,
+    "status": "paid",
+    "paymentMethod": "online",
+    "paidAt": "2026-06-21T16:00:07.612Z",
+    "upiId": "aps@upi",
+    "transactionId": "TXN-4EEL9UDRR"
+  },
+  {
+    "_id": "69o9sqzxnmqnz9z2m",
+    "createdAt": "2026-06-21T16:05:24.814Z",
+    "updatedAt": "2026-06-21T16:05:24.841Z",
+    "bookingId": "APS-2026-00002",
+    "userId": "owtpuftq1mqnyz40q",
+    "amount": 4500,
+    "status": "paid",
+    "paymentMethod": "online",
+    "paidAt": "2026-06-21T16:05:24.840Z",
+    "upiId": "aps@upi",
+    "transactionId": "TXN-5Y8MGKJWB"
+  }
+]

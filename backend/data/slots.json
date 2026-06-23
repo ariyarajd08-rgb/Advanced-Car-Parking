@@ -1,0 +1,364 @@
+[
+  {
+    "_id": "fkf3nqjximqnudj3u",
+    "createdAt": "2026-06-21T13:48:12.666Z",
+    "updatedAt": "2026-06-21T13:48:12.666Z",
+    "slotNumber": "L1",
+    "status": "available",
+    "price": 0,
+    "type": "none"
+  },
+  {
+    "_id": "4npw6rjnumqnudj3v",
+    "createdAt": "2026-06-21T13:48:12.667Z",
+    "updatedAt": "2026-06-21T13:48:12.667Z",
+    "slotNumber": "L2",
+    "status": "available",
+    "price": 0,
+    "type": "none"
+  },
+  {
+    "_id": "flts2c3bwmqnudj3x",
+    "createdAt": "2026-06-21T13:48:12.669Z",
+    "updatedAt": "2026-06-21T13:48:12.669Z",
+    "slotNumber": "L3",
+    "status": "available",
+    "price": 0,
+    "type": "none"
+  },
+  {
+    "_id": "txxxkwdcnmqnudj3z",
+    "createdAt": "2026-06-21T13:48:12.671Z",
+    "updatedAt": "2026-06-21T13:48:12.671Z",
+    "slotNumber": "L4",
+    "status": "available",
+    "price": 0,
+    "type": "none"
+  },
+  {
+    "_id": "k6tb1odtymqnudj40",
+    "createdAt": "2026-06-21T13:48:12.672Z",
+    "updatedAt": "2026-06-21T13:48:12.672Z",
+    "slotNumber": "L5",
+    "status": "available",
+    "price": 0,
+    "type": "none"
+  },
+  {
+    "_id": "8s8d4ho37mqnudj41",
+    "createdAt": "2026-06-21T13:48:12.673Z",
+    "updatedAt": "2026-06-21T13:48:12.673Z",
+    "slotNumber": "L6",
+    "status": "available",
+    "price": 0,
+    "type": "none"
+  },
+  {
+    "_id": "gqh6m37zzmqnudj42",
+    "createdAt": "2026-06-21T13:48:12.674Z",
+    "updatedAt": "2026-06-21T13:48:12.674Z",
+    "slotNumber": "L7",
+    "status": "available",
+    "price": 0,
+    "type": "none"
+  },
+  {
+    "_id": "hs2l1y7klmqnudj4a",
+    "createdAt": "2026-06-21T13:48:12.682Z",
+    "updatedAt": "2026-06-21T13:48:12.682Z",
+    "slotNumber": "L8",
+    "status": "available",
+    "price": 0,
+    "type": "none"
+  },
+  {
+    "_id": "pxfxs0doqmqnudj4b",
+    "createdAt": "2026-06-21T13:48:12.683Z",
+    "updatedAt": "2026-06-21T13:48:12.683Z",
+    "slotNumber": "L9",
+    "status": "available",
+    "price": 0,
+    "type": "none"
+  },
+  {
+    "_id": "9i6doa70omqnudj4c",
+    "createdAt": "2026-06-21T13:48:12.684Z",
+    "updatedAt": "2026-06-21T13:48:12.684Z",
+    "slotNumber": "L10",
+    "status": "available",
+    "price": 0,
+    "type": "none"
+  },
+  {
+    "_id": "5dnc18dp4mqnudj4d",
+    "createdAt": "2026-06-21T13:48:12.685Z",
+    "updatedAt": "2026-06-21T13:48:12.685Z",
+    "slotNumber": "L11",
+    "status": "available",
+    "price": 0,
+    "type": "none"
+  },
+  {
+    "_id": "km8ny3ysimqnudj4e",
+    "createdAt": "2026-06-21T13:48:12.686Z",
+    "updatedAt": "2026-06-21T13:48:12.686Z",
+    "slotNumber": "L12",
+    "status": "available",
+    "price": 0,
+    "type": "none"
+  },
+  {
+    "_id": "cdfools5imqnudj4f",
+    "createdAt": "2026-06-21T13:48:12.687Z",
+    "updatedAt": "2026-06-21T13:48:12.687Z",
+    "slotNumber": "L13",
+    "status": "available",
+    "price": 0,
+    "type": "none"
+  },
+  {
+    "_id": "zm5x0ptnnmqnudj4l",
+    "createdAt": "2026-06-21T13:48:12.693Z",
+    "updatedAt": "2026-06-21T16:00:07.578Z",
+    "slotNumber": "L14",
+    "status": "booked",
+    "price": 0,
+    "type": "permanent",
+    "bookedBy": "owtpuftq1mqnyz40q"
+  },
+  {
+    "_id": "7ingy032umqnudj4n",
+    "createdAt": "2026-06-21T13:48:12.695Z",
+    "updatedAt": "2026-06-21T13:48:12.695Z",
+    "slotNumber": "L15",
+    "status": "available",
+    "price": 0,
+    "type": "none"
+  },
+  {
+    "_id": "amx1tp7njmqnudj4q",
+    "createdAt": "2026-06-21T13:48:12.698Z",
+    "updatedAt": "2026-06-21T13:48:12.698Z",
+    "slotNumber": "L16",
+    "status": "available",
+    "price": 0,
+    "type": "none"
+  },
+  {
+    "_id": "sy5poxyosmqnudj4s",
+    "createdAt": "2026-06-21T13:48:12.700Z",
+    "updatedAt": "2026-06-21T13:48:12.700Z",
+    "slotNumber": "L17",
+    "status": "available",
+    "price": 0,
+    "type": "none"
+  },
+  {
+    "_id": "qstk5fj7emqnudj4t",
+    "createdAt": "2026-06-21T13:48:12.701Z",
+    "updatedAt": "2026-06-21T13:48:12.701Z",
+    "slotNumber": "L18",
+    "status": "available",
+    "price": 0,
+    "type": "none"
+  },
+  {
+    "_id": "zcw3q7zm7mqnudj4u",
+    "createdAt": "2026-06-21T13:48:12.702Z",
+    "updatedAt": "2026-06-21T13:48:12.702Z",
+    "slotNumber": "L19",
+    "status": "available",
+    "price": 0,
+    "type": "none"
+  },
+  {
+    "_id": "zv8y00rn2mqnudj4w",
+    "createdAt": "2026-06-21T13:48:12.704Z",
+    "updatedAt": "2026-06-21T13:48:12.704Z",
+    "slotNumber": "L20",
+    "status": "available",
+    "price": 0,
+    "type": "none"
+  },
+  {
+    "_id": "aojjcxhxfmqnudj4x",
+    "createdAt": "2026-06-21T13:48:12.705Z",
+    "updatedAt": "2026-06-21T13:48:12.705Z",
+    "slotNumber": "R1",
+    "status": "available",
+    "price": 0,
+    "type": "none"
+  },
+  {
+    "_id": "k4kzzo20qmqnudj4y",
+    "createdAt": "2026-06-21T13:48:12.706Z",
+    "updatedAt": "2026-06-21T13:48:12.706Z",
+    "slotNumber": "R2",
+    "status": "available",
+    "price": 0,
+    "type": "none"
+  },
+  {
+    "_id": "ojvi2ghmnmqnudj4z",
+    "createdAt": "2026-06-21T13:48:12.707Z",
+    "updatedAt": "2026-06-21T13:48:12.707Z",
+    "slotNumber": "R3",
+    "status": "available",
+    "price": 0,
+    "type": "none"
+  },
+  {
+    "_id": "w6sa6mhvomqnudj50",
+    "createdAt": "2026-06-21T13:48:12.708Z",
+    "updatedAt": "2026-06-21T13:48:12.708Z",
+    "slotNumber": "R4",
+    "status": "available",
+    "price": 0,
+    "type": "none"
+  },
+  {
+    "_id": "rkxzq4uq9mqnudj51",
+    "createdAt": "2026-06-21T13:48:12.709Z",
+    "updatedAt": "2026-06-21T13:48:12.709Z",
+    "slotNumber": "R5",
+    "status": "available",
+    "price": 0,
+    "type": "none"
+  },
+  {
+    "_id": "87hly1kzemqnudj52",
+    "createdAt": "2026-06-21T13:48:12.710Z",
+    "updatedAt": "2026-06-21T13:48:12.710Z",
+    "slotNumber": "R6",
+    "status": "available",
+    "price": 0,
+    "type": "none"
+  },
+  {
+    "_id": "cq7chyhgrmqnudj53",
+    "createdAt": "2026-06-21T13:48:12.711Z",
+    "updatedAt": "2026-06-21T13:48:12.711Z",
+    "slotNumber": "R7",
+    "status": "available",
+    "price": 0,
+    "type": "none"
+  },
+  {
+    "_id": "1jjzaevm3mqnudj54",
+    "createdAt": "2026-06-21T13:48:12.712Z",
+    "updatedAt": "2026-06-21T13:48:12.712Z",
+    "slotNumber": "R8",
+    "status": "available",
+    "price": 0,
+    "type": "none"
+  },
+  {
+    "_id": "d7jzqrf51mqnudj56",
+    "createdAt": "2026-06-21T13:48:12.714Z",
+    "updatedAt": "2026-06-21T13:48:12.714Z",
+    "slotNumber": "R9",
+    "status": "available",
+    "price": 0,
+    "type": "none"
+  },
+  {
+    "_id": "rj6yyzz25mqnudj56",
+    "createdAt": "2026-06-21T13:48:12.714Z",
+    "updatedAt": "2026-06-21T13:48:12.714Z",
+    "slotNumber": "R10",
+    "status": "available",
+    "price": 0,
+    "type": "none"
+  },
+  {
+    "_id": "84j9xsdm4mqnudj58",
+    "createdAt": "2026-06-21T13:48:12.716Z",
+    "updatedAt": "2026-06-21T13:48:12.716Z",
+    "slotNumber": "R11",
+    "status": "available",
+    "price": 0,
+    "type": "none"
+  },
+  {
+    "_id": "jgbdyk72kmqnudj59",
+    "createdAt": "2026-06-21T13:48:12.717Z",
+    "updatedAt": "2026-06-21T13:48:12.717Z",
+    "slotNumber": "R12",
+    "status": "available",
+    "price": 0,
+    "type": "none"
+  },
+  {
+    "_id": "yztjdgzesmqnudj5a",
+    "createdAt": "2026-06-21T13:48:12.718Z",
+    "updatedAt": "2026-06-21T13:48:12.718Z",
+    "slotNumber": "R13",
+    "status": "available",
+    "price": 0,
+    "type": "none"
+  },
+  {
+    "_id": "1rgjgisu7mqnudj5b",
+    "createdAt": "2026-06-21T13:48:12.719Z",
+    "updatedAt": "2026-06-21T13:48:12.719Z",
+    "slotNumber": "R14",
+    "status": "available",
+    "price": 0,
+    "type": "none"
+  },
+  {
+    "_id": "f9i3xyx3tmqnudj5c",
+    "createdAt": "2026-06-21T13:48:12.720Z",
+    "updatedAt": "2026-06-21T13:48:12.720Z",
+    "slotNumber": "R15",
+    "status": "available",
+    "price": 0,
+    "type": "none"
+  },
+  {
+    "_id": "agfqok0j7mqnudj5d",
+    "createdAt": "2026-06-21T13:48:12.721Z",
+    "updatedAt": "2026-06-21T13:48:12.721Z",
+    "slotNumber": "R16",
+    "status": "available",
+    "price": 0,
+    "type": "none"
+  },
+  {
+    "_id": "xoxw5c4btmqnudj5e",
+    "createdAt": "2026-06-21T13:48:12.722Z",
+    "updatedAt": "2026-06-21T16:05:24.812Z",
+    "slotNumber": "R17",
+    "status": "booked",
+    "price": 0,
+    "type": "permanent",
+    "bookedBy": "owtpuftq1mqnyz40q"
+  },
+  {
+    "_id": "67khpdy0fmqnudj5f",
+    "createdAt": "2026-06-21T13:48:12.723Z",
+    "updatedAt": "2026-06-21T13:48:12.723Z",
+    "slotNumber": "R18",
+    "status": "available",
+    "price": 0,
+    "type": "none"
+  },
+  {
+    "_id": "v6rh75ldumqnudj5g",
+    "createdAt": "2026-06-21T13:48:12.724Z",
+    "updatedAt": "2026-06-21T13:48:12.724Z",
+    "slotNumber": "R19",
+    "status": "available",
+    "price": 0,
+    "type": "none"
+  },
+  {
+    "_id": "thh20ezavmqnudj5h",
+    "createdAt": "2026-06-21T13:48:12.725Z",
+    "updatedAt": "2026-06-21T13:48:12.725Z",
+    "slotNumber": "R20",
+    "status": "available",
+    "price": 0,
+    "type": "none"
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "_id": "t6xwpixi9mqnz36am",
+    "createdAt": "2026-06-21T16:00:07.582Z",
+    "updatedAt": "2026-06-21T16:00:07.582Z",
+    "userId": "owtpuftq1mqnyz40q",
+    "bookingId": "APS-2026-00001",
+    "message": "Dear Ariya raj D, your booking for slot L14 is confirmed. Booking ID: APS-2026-00001. Amount: ₹3000. Please pay at the online portal.",
+    "type": "confirmation",
+    "channel": "email",
+    "status": "sent"
+  },
+  {
+    "_id": "epfojb39amqnz9z2n",
+    "createdAt": "2026-06-21T16:05:24.815Z",
+    "updatedAt": "2026-06-21T16:05:24.815Z",
+    "userId": "owtpuftq1mqnyz40q",
+    "bookingId": "APS-2026-00002",
+    "message": "Dear Saradha devi A, your booking for slot R17 is confirmed. Booking ID: APS-2026-00002. Amount: ₹4500. Please pay at the online portal.",
+    "type": "confirmation",
+    "channel": "email",
+    "status": "sent"
+  }
+]
