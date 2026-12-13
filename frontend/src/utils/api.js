@@ -1,4 +1,4 @@
-const API_URL = 'https://advanced-car-parking.onrender.com';
+const API_URL = 'https://advanced-car-parking.onrender.com/api';
 
 const request = async (endpoint, options = {}) => {
   const token = localStorage.getItem('aps_token');
